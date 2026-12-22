@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "High Country",
+  "short_name": "High Country",
+  "description": "Strength training for hikers, one summit at a time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10282a",
+  "theme_color": "#10282a",
+  "categories": ["fitness", "health", "games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
