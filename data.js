@@ -32,14 +32,14 @@ slrdl:{n:'Single-leg deadlift',pool:'hinge',eq:'One dumbbell',m:['hams','glutes'
 pullthru:{n:'Cable pull-through',pool:'hinge',eq:'Cable tower, low, rope',m:['glutes','hams'],stat:'descend',w:40,inc:5,u:'lb',t:[2,1,1,1],first:'e',az:15,r:[10,12],
  a:st({f:[0,.09,.24,0,12],h:['d',.16,-.5,-.14]}),b:st({y:.84,x:-.24,lean:62,f:[0,.09,.24,0,12],h:['d',-.42,-.3,-.14]}),props:[['tower',-1.7,0,.3],['cable',[-1.62,.3,0],'M'],['rope']],
  cues:['Face away from the tower, rope between your legs','Let the cable pull your hips back','Snap your hips through and squeeze'],miss:'Pulling with your arms. They are just ropes.',why:'Teaches a strong hip drive with almost no load on your back.'},
-hamcurl:{n:'Ball hamstring curl',pool:'hinge2',eq:'Stability ball',m:['hams','glutes','core'],stat:'descend',w:0,inc:0,u:'',t:[3,0,1,1],first:'c',az:12,r:[8,12],
+hamcurl:{n:'Ball hamstring curl',lad:1,pool:'hinge2',eq:'Stability ball',m:['hams','glutes','core'],stat:'descend',w:0,inc:0,u:'',t:[3,0,1,1],first:'c',az:12,r:[8,12],
  a:st({y:.33,lean:-112,h:['w',-.02,.05,.36],f:[.77,.6,.09,-75],kp:[0,1,0]}),b:st({y:.42,lean:-122,h:['w',-.02,.05,.36],f:[.38,.62,.09,-40],kp:[0,1,0]}),props:[['swiss']],
  cues:['Heels on the ball, hips lifted','Pull the ball in without dropping your hips','Roll it out for three slow seconds'],miss:'Hips sagging on the way out.',why:'Protects hamstrings when your stride gets long on downhills.'},
 /* pull */
 dbrow:{n:'One-arm dumbbell row',pool:'pull',eq:'Dumbbell and bench',m:['back','arms'],stat:'pull',side:1,w:35,inc:5,u:'lb',t:[2,0,1,1],first:'c',az:20,
  a:st({y:.82,x:-.24,lean:68,h:['d',.02,-.52,0],hL:['w',.36,.5,-.2],f:[-.28,.09,.2],fL:[-.02,.09,.14]}),b:st({y:.82,x:-.24,lean:68,h:['d',-.24,-.12,.04],hL:['w',.36,.5,-.2],f:[-.28,.09,.2],fL:[-.02,.09,.14],ep:[-1,.6,.1]}),props:[['bench',.55,-.22,0],['db','R','x']],
  cues:['Hand on the bench, back flat like a table','Pull your elbow toward your back pocket','Pause one second, lower with control'],miss:'Twisting to heave it up.',why:'Pulling strength for ladders, roots and trekking poles.'},
-trxrow:{n:'TRX row',pool:'pull',eq:'TRX straps',m:['back','arms','core'],stat:'pull',w:0,inc:0,u:'',t:[3,0,1,1],first:'c',az:12,r:[10,15],
+trxrow:{n:'TRX row',lad:1,pool:'pull',eq:'TRX straps',m:['back','arms','core'],stat:'pull',w:0,inc:0,u:'',t:[3,0,1,1],first:'c',az:12,r:[10,15],
  a:st({x:-.55,y:.75,lean:-40,h:['w',-.53,1.53,.12],f:[0,.09,.1,-30]}),b:st({x:-.27,y:.91,lean:-18,h:['w',-.24,1.33,.16],f:[0,.09,.1,-15],ep:[-1,-.4,.35]}),props:[['frame',.1],['trx',[.1,2.35,0],'H']],
  cues:['Lean back, body straight as a plank','Pull your ribs to the handles','Walk your feet forward to make it harder'],miss:'Hips sagging. Squeeze your glutes.',why:'Back and trunk working together, as they do on a scramble.'},
 pulldown:{n:'Lat pulldown',pool:'pull',eq:'Lat pulldown machine',m:['back','arms'],stat:'pull',w:90,inc:10,u:'lb',t:[3,0,1,1],first:'c',az:38,
@@ -51,7 +51,10 @@ facepull:{n:'Cable face pull',pool:'pull2',eq:'Cable tower, face height, rope',m
 /* push */
 pushup:{n:'Slow push-up',pool:'push',eq:'Floor, or feet on the bench',m:['chest','arms','core'],stat:'push',w:0,inc:0,u:'',t:[3,1,1,0],first:'e',az:14,r:[12,20],
  a:st({x:-.1,y:.44,lean:69,h:['w',.4,.06,.26],f:[-.95,.14,.08,78]}),b:st({x:-.04,y:.215,lean:85,h:['w',.4,.06,.26],f:[-.95,.14,.08,78],ep:[-1,.5,.7]}),props:[],
- cues:['Body in one line from head to heels','Lower for three seconds, one second at the bottom','Past 20 reps? Put your feet on the bench'],miss:'Hips dropping before your chest does.',why:'Catches you in a fall and drives your poles.'},
+ cues:['Body in one line from head to heels','Lower for three seconds, one second at the bottom','Easy at 20? Swap to the feet-raised version'],miss:'Hips dropping before your chest does.',why:'Catches you in a fall and drives your poles.'},
+pushfeet:{n:'Feet-raised push-up',pool:'push',eq:'Flat bench',m:['chest','shoulders','arms','core'],stat:'push',w:0,inc:0,u:'',t:[3,1,1,0],first:'e',az:14,r:[10,15],lad:1,
+ a:st({x:-.06,y:.6,lean:90,h:['w',.4,.06,.26],f:[-.93,.6,.08,80]}),b:st({x:-.1,y:.36,lean:106,h:['w',.4,.06,.26],f:[-.93,.6,.08,80],ep:[-1,.5,.7]}),props:[['bench',-1.38,0,0]],
+ cues:['Toes on the bench, body in one line','Lower for three seconds, chest just off the floor','Too hard today? Finish the set with your feet down'],miss:'Hips sagging toward the floor.',why:'Pushing strength for poles and catching a fall, at a level that still challenges you.'},
 incline:{n:'Incline dumbbell press',pool:'push',eq:'Adjustable bench, two dumbbells',m:['chest','shoulders','arms'],stat:'push',w:30,inc:5,u:'lb each',t:[3,0,1,0],first:'e',az:35,
  a:st({x:.05,y:.5,lean:-50,h:['d',.02,.54,-.04],f:[.58,.09,.2],kp:[.3,1,.3]}),b:st({x:.05,y:.5,lean:-50,h:['d',.1,.04,.12],f:[.58,.09,.2],ep:[.2,-1,.6],kp:[.3,1,.3]}),props:[['bench',0,0,42],['db','R','z'],['db','L','z']],
  cues:['Set the bench to a low incline','Lower to the sides of your chest, elbows at 45°','Press up until your arms are straight'],miss:'Elbows flared straight out.',why:'Balanced upper-body strength without adding much bulk.'},
@@ -81,7 +84,7 @@ chop:{n:'Low-to-high cable lift',pool:'core',eq:'Cable tower, low, rope or handl
 sideplank:{n:'Side plank',pool:'core',kind:'time',sec:30,eq:'Mat',m:['core','glutes'],stat:'core',side:1,w:0,inc:0,u:'',az:82,hold:1,
  a:st({y:.36,roll:70,h:['w',.27,.05,.52],hL:['s',.1,-.4,.18],f:[0,.07,-.8,0],fL:[0,.19,-.78,0],fb:1,ep:[0,-1,0]}),b:st({y:.385,roll:70,h:['w',.27,.05,.52],hL:['s',.1,-.4,.18],f:[0,.07,-.8,0],fL:[0,.19,-.78,0],fb:1,ep:[0,-1,0]}),props:[],
  cues:['Elbow under your shoulder','Lift your hips until you are one line','Breathe normally'],miss:'Hips rolling back.',why:'Hip and side strength to keep your pelvis level on each step.'},
-bodysaw:{n:'TRX body saw',tt:'Two slow seconds back, one second forward.',pool:'core',eq:'TRX straps, feet in cradles',m:['core','shoulders'],stat:'core',w:0,inc:0,u:'',t:[2,0,1,0],first:'e',az:14,r:[8,12],
+bodysaw:{n:'TRX body saw',lad:1,pool:'core',eq:'TRX straps, feet in cradles',m:['core','shoulders'],stat:'core',w:0,inc:0,u:'',t:[2,0,1,0],first:'e',az:14,r:[8,12],
  a:st({x:-.1,y:.4,lean:88,h:['w',.62,.05,.17],f:[-.95,.4,.08,80],ep:[-.4,-1,0]}),b:st({x:-.24,y:.39,lean:87,h:['w',.62,.05,.17],f:[-1.09,.4,.08,80],ep:[-.4,-1,0]}),props:[['frame',-.95],['trx',[-.95,2.35,0],'F']],
  cues:['Forearm plank with feet in the straps','Rock back a few inches, then forward','Keep your ribs tucked'],miss:'Lower back sagging. Shorten the rock.',why:'A harder plank for someone who already holds two minutes.'},
 /* ankles */
@@ -123,6 +126,48 @@ hipflex:{n:'Hip flexor stretch',pool:'cool',kind:'flow',sec:50,m:['quads'],az:12
 hamstretch:{n:'Hamstring stretch',pool:'cool',kind:'flow',sec:50,m:['hams','calves'],az:12,hold:1,t:[2,2,2,2],first:'e',a:st({y:.88,x:-.12,lean:38,f:[.36,.1,.1,-22],fL:[-.12,.09,.1],h:['w',.1,.78,.12]}),b:st({y:.86,x:-.16,lean:48,f:[.36,.1,.1,-22],fL:[-.12,.09,.1],h:['w',.12,.72,.12]}),props:[],cues:['Front heel down, toes up, hips back. Switch halfway']},
 child:{n:'Child’s pose breathing',pool:'cool',kind:'flow',sec:50,m:['back'],az:14,hold:1,t:[4,0,4,0],first:'e',a:st({y:.3,x:-.1,lean:98,h:['w',.86,.06,.16],f:[-.2,.08,.1,88],kp:[1,-.4,.2]}),b:st({y:.27,x:-.12,lean:101,h:['w',.86,.06,.16],f:[-.2,.08,.1,88],kp:[1,-.4,.2]}),props:[],cues:['Breathe in for four, out for six']},
 };
+const CABLE=h=>[`Pull the knob on the sliding carriage and move it to ${h}. Let the knob click into a hole, then tug to check`,'Clip on the attachment and push the pin into the weight you want on the stack'];
+// How to set each move up. art: a small diagram (cable height as a share of body height, bench angle, or strap length)
+const SETUP={
+goblet:{s:['Hold a kettlebell by the sides of its handle, or cup one end of an upright dumbbell','Stand on the mat, feet a little wider than your hips','Turn your toes out slightly']},
+split:{s:['Hold one dumbbell in each hand, arms by your sides','Take one long step forward and stay there for the whole set','Let your back heel come up. Feet hip-width apart, not in one line']},
+latlunge:{s:['Hold one kettlebell at your chest','Start with feet together and leave a wide step of clear floor on both sides']},
+stepup:{s:['Set the bench flat and push down on it to check it does not rock','A lower step is better if your knee rises above your hip','Stand close, one dumbbell in each hand']},
+legext:{s:['Sit with your back flat on the pad','Move the seat so your knees line up with the round pivot on the side','Set the roller just above your ankles, then pin the weight','The placard on the machine shows which pad goes where']},
+rdl:{s:['Pick up two dumbbells by bending your legs','Stand with feet hip-width apart, weights resting on your thighs','Leave a step of clear floor behind you']},
+slrdl:{s:['Hold one dumbbell in the hand opposite the leg you stand on','Stand near a wall or the rack so you can touch it if you wobble']},
+pullthru:{art:['cable',.12],s:[...CABLE('the lowest hole'),'Use the rope. Face away, reach between your legs for it, then walk forward two steps']},
+hamcurl:{s:['Lie on the mat with your heels on top of a stability ball','Arms flat on the floor for balance','Lift your hips before the first rep']},
+dbrow:{art:['bench',0],s:['Set the bench flat','Put your left hand on the bench and step your feet back until your back is flat like a table','Dumbbell in your right hand, hanging straight down. Swap sides after']},
+trxrow:{art:['trx','waist'],s:['Adjust the straps so the handles hang about waist height','Hold both handles, lean back and walk your feet forward','More upright is easier. More lean is harder']},
+pulldown:{s:['Sit down and set the thigh pad so it holds your legs snugly','Pin the weight, then stand to grab the bar a bit wider than your shoulders','Keep hold of the bar as you sit']},
+facepull:{art:['cable',.92],s:[...CABLE('face height'),'Use the rope, thumbs toward you. Step back until your arms are straight']},
+pushup:{s:['Hands on the mat, just wider than your shoulders','Feet together or slightly apart']},
+pushfeet:{art:['bench',0],s:['Set the bench flat, its long side pointing away from you. Check it does not slide','Hands on the mat first, then put your toes up on the end of the bench','Hands just wider than your shoulders']},
+incline:{art:['bench',35],s:['Pull the pin behind the bench back and set it to a low slope, about 30 to 45 degrees','Sit with a dumbbell on each thigh, then lean back and let your knees help them up','When you finish, bring them back to your thighs before you sit up']},
+hkpress:{s:['Kneel on the mat with one knee down and the other foot in front','Hold the dumbbell at your shoulder, on the same side as the knee that is down','Check you have clear space overhead']},
+cablepress:{art:['cable',.72],s:[...CABLE('chest height'),'Use one handle. Face away from the tower, one foot in front of the other, and step out until the cable is tight']},
+farmer:{s:['Pick a heavy pair of dumbbells and lift them with your legs','Clear a straight path. Short on space? March on the spot']},
+suitcase:{s:['One heavy dumbbell, held at your side like a suitcase','Clear a straight path, or march on the spot']},
+sandbag:{s:['Take a TRX sandbag from the rack. The weight is printed on it','Squat to pick it up, then hug it high on your chest']},
+pallof:{art:['cable',.7],s:[...CABLE('chest height'),'Use one handle, both hands on it. Stand side-on to the tower and step out until it pulls you sideways']},
+deadbug:{s:['Lie on your back on the mat','Arms straight up, knees bent above your hips']},
+chop:{art:['cable',.15],s:[...CABLE('a low hole, below your knee'),'Hold the handle or rope with both hands. Stand side-on to the tower, one big step out']},
+sideplank:{s:['Lie on your side on the mat, elbow right under your shoulder','Stack your feet, or put the top foot in front for balance']},
+bodysaw:{art:['trx','calf'],s:['Lengthen the straps so the foot loops hang at mid-calf height','Sit facing the rack, put your toes in the loops, then roll over','Come up onto your forearms']},
+calf:{s:['Stand with the ball of one foot on a step edge or a weight plate','Light touch on the rack for balance','Dumbbell in the other hand']},
+balance:{s:['Place the BOSU dome side up, next to a wall or the rack','Step onto the middle of the dome, holding on until you feel steady']},
+slam:{s:['Choose a textured ball. The smooth ones bounce back at you','Clear the floor around you and stand on the wood, not near the dumbbells']},
+swing:{s:['Put the kettlebell on the floor about a foot in front of you','Feet wider than your hips','Check nobody is in front of you']},
+bag:{s:['Put on gloves or wraps. Without them, go light with open palms','Stand one arm’s length away, one foot slightly ahead','Make sure the bag can swing freely']},
+ropes:{s:['Pull both ends of the rope out until there is a little slack','Hold one end in each hand, thumbs up','Sink into a quarter squat']},
+hang:{s:['Use the high bar on the TRX rack or the cable machine','Stand on something steady if you cannot reach it. Do not jump','Full grip, thumbs around the bar']},
+stance:{s:['Stand next to a wall with your hands free','Use the leg that feels less steady']},
+pushtest:{s:['Hands on the mat, just wider than your shoulders','Feet on the floor for this one, so scores stay comparable']}};
+SETUP.slamfin=SETUP.slam;
+// Which body area a move leans on: k knee, b lower back, s shoulder, w wrist or elbow
+const LOADS={goblet:'kb',split:'k',latlunge:'k',stepup:'k',legext:'k',rdl:'b',slrdl:'b',pullthru:'b',dbrow:'b',pulldown:'s',facepull:'s',pushup:'sw',pushfeet:'sw',incline:'s',hkpress:'s',cablepress:'s',farmer:'bw',suitcase:'bw',sandbag:'b',chop:'bs',sideplank:'s',bodysaw:'sb',balance:'k',slam:'bs',slamfin:'bs',swing:'b',bag:'sw',ropes:'sw',hang:'sw',pushtest:'sw'};
+const GENTLE=['hamcurl','pallof','deadbug','calf','facepull','trxrow','legext','sideplank'];
 for(const k in EX){const e=EX[k];e.id=k;if(e.like){const s=EX[e.like];for(const p of['a','b','t','first','props','fast'])e[p]??=s[p]}e.t??=[2,0,1,0]}
 
 const PEAKS=[['Cold Mountain',6030],['Sam Knob',6050],['Craggy Dome',6105],['Mount Hardy',6110],['Black Balsam Knob',6214],['Mount Kephart',6217],['Roan High Knob',6285],['Waterrock Knob',6292],['Celo Knob',6327],['Blackstock Knob',6359],['Richland Balsam',6410],['Mount Gibbes',6571],['Mount Le Conte',6593],['Kuwohi',6643],['Mount Craig',6647],['Mount Mitchell',6684]];
@@ -134,9 +179,9 @@ const CHAPTERS=[
 // Both days train the same four patterns; the order swaps so each pair gets a turn while fresh.
 const DAYS=[{n:'Climb day',a:['knee','pull'],b:['hinge','push']},{n:'Descent day',a:['hinge','push'],b:['knee','pull']}];
 // Main lifts hold for a whole four-session chapter. Later choices are used when stair-type moves are off.
-const ANCHOR={knee:[['goblet'],['split'],['stepup','goblet'],['split']],hinge:[['rdl'],['rdl'],['slrdl'],['rdl']],pull:[['dbrow'],['pulldown'],['trxrow'],['pulldown']],push:[['pushup'],['incline'],['hkpress'],['incline']]};
+const ANCHOR={knee:[['goblet'],['split'],['stepup','goblet'],['split']],hinge:[['rdl'],['rdl'],['slrdl'],['rdl']],pull:[['dbrow'],['pulldown'],['trxrow'],['pulldown']],push:[['pushfeet','pushup'],['incline'],['hkpress'],['incline']]};
 // These rotate every session.
-const POOLS={knee:['goblet','split','stepup','latlunge','legext'],hinge:['rdl','slrdl','pullthru','hamcurl'],pull:['dbrow','trxrow','pulldown','facepull'],push:['pushup','incline','hkpress','cablepress'],carry:['farmer','suitcase','sandbag'],core:['pallof','deadbug','chop','sideplank','bodysaw'],armor:['calf','facepull','balance','legext','calf','hamcurl'],power:['slam','swing'],fin:['bag','ropes','slamfin']};
+const POOLS={knee:['goblet','split','stepup','latlunge','legext'],hinge:['rdl','slrdl','pullthru','hamcurl'],pull:['dbrow','trxrow','pulldown','facepull'],push:['pushfeet','pushup','incline','hkpress','cablepress'],carry:['farmer','suitcase','sandbag'],core:['pallof','deadbug','chop','sideplank','bodysaw'],armor:['calf','facepull','balance','legext','calf','hamcurl'],power:['slam','swing'],fin:['bag','ropes','slamfin']};
 
 const CARDS=[
 {id:'clear',n:'Clear skies',d:'The plan as written. Good for a first try or a tired day.',ft:0,ic:'sun'},

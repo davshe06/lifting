@@ -21,8 +21,8 @@ Progress is saved only on the phone you play on. Nothing is sent anywhere. Use *
 - `scene.js`: the 3D world and trainer
 - `app.js`: game logic and screens
 - `index.html`: layout and styles
-- `sw.js`: offline support. Raise the number in `CACHE` when you change anything in `vendor` or `icons`.
+- `sw.js`: offline support. Raise the number in `CACHE` with every change, or installed phones keep the old version.
 
-There is no build step. Push to `main` and the site updates.
+There is no build step. Raise the number in `sw.js`, push to `main`, and the site updates.
 
 Uses [three.js](https://threejs.org) (MIT) and the [National Park](https://nationalparktypeface.com) typeface (SIL Open Font License).
